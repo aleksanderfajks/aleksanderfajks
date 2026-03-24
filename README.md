@@ -1,6 +1,6 @@
 # Hey there 👋
 
-Intelligent Electronics student at Wrocław tergeting embedded systems and C/C++ development.
+Intelligent Electronics student at Wrocław University of Science and Technology tergeting embedded systems and C/C++ development.
 
 ## 🌱 I’m currently trying to learn Linux, docker, setting up a VM, etc.
 
@@ -12,7 +12,8 @@ Intelligent Electronics student at Wrocław tergeting embedded systems and C/C++
 C++ · C · Python · C# · Git
 
 ## 📫 Contact
-fajks.aleksander@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/aleksander-fajks-8046a23b8/)
+- [Email](mailto:fajks.aleksander@gmail.com)
 
 
 <!--
