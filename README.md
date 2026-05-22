@@ -2,14 +2,15 @@
 
 Intelligent Electronics student at Wrocław University of Science and Technology tergeting embedded systems and C/C++ development.
 
-## 🌱 I’m currently trying to learn Linux, docker, setting up a VM, etc.
+## 🌱 I’m currently trying to learn embedded systems, Linux, docker, setting up a VM, etc.
 
 ## 🔭 I’m currently working on
 - Personal Homelab - mostly reusing old electronics (not going that well 😅,but also not giving up 😎)
 - Personal File Server - using old laptop, also trying to self host some useful tools
+- Automation Script - basic python script to help me automate daily activities
 
 ## 🔧 Languages & Tools
-C++ · C · Python · C# · Git
+C++ · C · Python · Octave · Git
 
 ## 📫 Contact
 - [LinkedIn](https://www.linkedin.com/in/aleksander-fajks-8046a23b8/)
